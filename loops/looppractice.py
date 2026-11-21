@@ -4,4 +4,5 @@ for i in range(5):
 if i>5:
     pass
 
-print("some useful work")
+# print("some useful work")
+print("amruta")
