@@ -59,3 +59,10 @@ print("amruta")
 
 print("apna clg",end="&")
 print("amruta")
+
+
+def calc_avg(a,b):
+    return (a+b)/2
+
+avg=calc_avg(2,4)
+print(avg)
