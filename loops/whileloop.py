@@ -59,3 +59,13 @@ while i < len(num):
         print("finding..")
     i+=1
 
+
+
+
+N=int(input("enter a number:"))
+sum=0
+i=1
+while i<=N:
+    sum=sum+i
+    i+=1
+print(sum)

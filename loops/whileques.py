@@ -56,11 +56,29 @@
 
 #wap to find the factorial of first n numbers.
 
-n = 5
-fact = 1
-i = 1
-while i<= n:
-    fact *= i
-    i +=1
+# n = 5
+# fact = 1
+# i = 1
+# while i<= n:
+#     fact *= i
+#     i +=1
 
-print("factorial=",fact)
+# print("factorial=",fact)
+
+
+
+# 1.	Write a Python program to calculate the sum of natural numbers from 1 to N using a while loop.
+
+# N=int(input("enter num:"))
+# sum=0
+# i=1
+# while i<=N:
+#     sum=sum+i
+#     i+=1
+# print(sum)
+
+
+
+
+# 1.	Write a Python program to print numbers from 1 to 20, skipping multiples of 3 using the continue statement.
+

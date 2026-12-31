@@ -17,3 +17,8 @@
 # f=open('myfile.txt','r') 
 # data = f.read()
 # print(data)
+
+with open ("myfile.txt","w") as f:
+    f.write("hello")
+with open ("myfile.txt","r") as f:
+    print(f.read())
